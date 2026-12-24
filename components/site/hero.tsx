@@ -205,7 +205,7 @@ export function Hero() {
       <dl className="hero-facts">
         <div>
           <dt>Experience</dt>
-          <dd>AI intern at Bosch and AI POWER</dd>
+          <dd>AI engineer intern at Bosch and AI POWER</dd>
         </div>
         <div>
           <dt>Studying</dt>

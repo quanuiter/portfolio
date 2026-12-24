@@ -4,7 +4,7 @@ const NLI = 'https://github.com/quanuiter/NLI'
 const ROWS = [
   {
     name: 'Career',
-    text: 'AI engineer intern at AI POWER, then AI intern at Bosch.',
+    text: 'AI engineer intern at AI POWER, then at Bosch.',
     tech: '',
     links: [['See the career', '#career']],
   },

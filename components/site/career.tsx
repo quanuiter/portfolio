@@ -6,7 +6,7 @@ import { INK, clamp, ease, fitCanvas, prefersCalm, sample } from '@/lib/night'
 /** Earliest first. `stage` picks the colour of the step and the EEG that runs along its top. */
 const STEPS = [
   { company: 'AI POWER', role: 'AI engineer intern', stage: 2, height: 0.4 },
-  { company: 'Bosch', role: 'AI intern', stage: 0, height: 0.68 },
+  { company: 'Bosch', role: 'AI engineer intern', stage: 0, height: 0.68 },
 ]
 
 /** The career as the end of a hypnogram: every job is a step closer to fully awake. */
