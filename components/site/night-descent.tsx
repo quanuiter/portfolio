@@ -98,8 +98,8 @@ export function NightDescent() {
       const settle = ease(fall)
       const plotX = mix(0, small ? 52 : Math.max(96, w * 0.08), settle)
       const plotW = mix(w, w - (small ? 52 + 16 : Math.max(96, w * 0.08) + Math.max(28, w * 0.04)), settle)
-      const top = h * (small ? 0.48 : 0.46)
-      const gap = (h * (small ? 0.4 : 0.42)) / 5
+      const top = h * (small ? 0.47 : 0.46)
+      const gap = (h * (small ? 0.36 : 0.42)) / 5
       const bar = gap * 0.62
       const toX = (e: number) => plotX + ((e - left) / span) * plotW
       const tile = plotW / span
@@ -226,6 +226,14 @@ export function NightDescent() {
             </div>
           ))}
         </div>
+        <p className="descent-skip">
+          <a className="button" href="#sleep-results">
+            Skip to results
+          </a>
+          <a className="button" href="#nli">
+            Skip to NLI
+          </a>
+        </p>
         <div ref={outro} className="descent-outro">
           <h3>One night is {COUNT} decisions</h3>
           <p>

@@ -9,14 +9,24 @@ export function Nli() {
       <div className="wrap">
         <div className="nli-head">
           <h2 id="nli-title">NLI</h2>
-          <p className="lead">
-            Natural language inference in Vietnamese: read two sentences, decide whether the second one follows. Easy for you. Play against six models
-            on pairs that were written to fool them.
-          </p>
+          <div>
+            <p className="lead">
+              Natural language inference in Vietnamese: read two sentences, decide whether the second one follows. Easy for you. Play against six
+              models on pairs that were written to fool them.
+            </p>
+            <p className="links">
+              <a className="button" href="#nli-results">
+                Skip to results
+              </a>
+              <a className="button" href="#work">
+                Skip to more work
+              </a>
+            </p>
+          </div>
         </div>
         <TrapGame />
 
-        <div className="split nli-gap">
+        <div id="nli-results" className="split nli-gap">
           <h3 className="big">They learned a shortcut, not the language</h3>
           <div>
             <p>

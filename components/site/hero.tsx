@@ -73,7 +73,7 @@ export function Hero() {
       const asleep = clamp(depth / 3)
       const base = mix(box.stacked ? 84 : 70, 125, asleep)
       const widths = letters.map((_, i) => mix(base, 125, pull[i] * (1 - asleep)))
-      const cap = box.h * (box.stacked ? 0.155 : 0.42)
+      const cap = box.h * (box.stacked ? 0.13 : 0.36)
       const measureLine = (line: number[]) => line.reduce((sum, i) => sum + between(advances[i], widths[i]), box.stacked ? 0 : (WORDS.length - 1) * space)
       /* stacked lines are limited by height, so widen the letters until each line fills the measure */
       if (box.stacked) for (const line of lines) while (widths[line[0]] < 125 && measureLine(line) * cap < box.w) for (const i of line) widths[i] = Math.min(125, widths[i] + 1.5)
@@ -202,6 +202,24 @@ export function Hero() {
 
   return (
     <section ref={section} id="top" className="hero">
+      <dl className="hero-facts">
+        <div>
+          <dt>Studying</dt>
+          <dd>Information Systems at UIT, VNU-HCM</dd>
+        </div>
+        <div>
+          <dt>Working on</dt>
+          <dd>Machine learning research, data, full-stack web</dd>
+        </div>
+        <div>
+          <dt>GPA</dt>
+          <dd>8.27 out of 10</dd>
+        </div>
+        <div>
+          <dt>Based in</dt>
+          <dd>Ho Chi Minh City</dd>
+        </div>
+      </dl>
       <h1 ref={title} aria-label={WORDS.join(' ')}>
         {WORDS.map((word) => (
           <span key={word} className="hero-word" aria-hidden="true">
@@ -217,7 +235,20 @@ export function Hero() {
         <canvas ref={canvas} aria-hidden="true" />
       </div>
       <div className="hero-foot">
-        <p className="lead">I build models that read brainwaves and Vietnamese, then I go looking for where they break.</p>
+        <div>
+          <p className="lead">I build models that read brainwaves and Vietnamese, then I go looking for where they break.</p>
+          <p className="links">
+            <a className="button" href="#overview">
+              The short version
+            </a>
+            <a className="button" href="#contact">
+              Contact
+            </a>
+            <a className="button" href="https://github.com/quanuiter">
+              GitHub
+            </a>
+          </p>
+        </div>
         <p className="hero-note">
           <strong aria-hidden="true">{STAGES[stage].name}</strong>
           <span className="motion-only">Real EEG. Hold still for a few seconds and this page falls asleep.</span>

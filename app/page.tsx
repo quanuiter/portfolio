@@ -4,6 +4,7 @@ import { Header } from '@/components/site/header'
 import { Hero } from '@/components/site/hero'
 import { NightDescent } from '@/components/site/night-descent'
 import { Nli } from '@/components/site/nli'
+import { Overview } from '@/components/site/overview'
 import { SleepFindings } from '@/components/site/sleep-findings'
 import { Work } from '@/components/site/work'
 
@@ -13,6 +14,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <Overview />
         <div id="sleeptcn">
           <NightDescent />
           <SleepFindings />

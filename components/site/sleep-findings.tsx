@@ -5,7 +5,7 @@ const REPO = 'https://github.com/quanuiter/SleepTCN'
 
 export function SleepFindings() {
   return (
-    <section className="findings" aria-label="SleepTCN results">
+    <section id="sleep-results" className="findings" aria-label="SleepTCN results">
       <div className="wrap">
         <div className="split">
           <h3 className="big">The median night, not the best one</h3>
