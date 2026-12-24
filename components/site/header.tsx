@@ -1,20 +1,23 @@
 'use client'
 
 import { useEffect, useRef } from 'react'
+import { DAYPARTS, useDaypart } from '@/lib/daypart'
+import { STAGES } from '@/lib/night'
 
 /** The navigation is a hypnogram of the page: each section sits at the depth of its sleep stage. */
-const NAV = [
+const SECTIONS = [
   { id: 'sleeptcn', label: 'SleepTCN', level: 4, color: '#1E3C84' },
   { id: 'nli', label: 'NLI', level: 1, color: '#B83A76' },
   { id: 'career', label: 'Career', level: 3, color: '#4A90D9' },
   { id: 'work', label: 'More work', level: 4, color: '#1E3C84' },
   { id: 'about', label: 'About', level: 2, color: '#A3CDEB' },
-  { id: 'contact', label: 'Contact', level: 0, color: '#F2B13B' },
 ]
 
 export function Header() {
   const nav = useRef<HTMLElement>(null)
   const head = useRef<HTMLSpanElement>(null)
+  const { level, color } = STAGES[DAYPARTS[useDaypart()].stage]
+  const items = [...SECTIONS, { id: 'contact', label: 'Contact', level, color }]
 
   useEffect(() => {
     let frame = 0
@@ -24,16 +27,17 @@ export function Header() {
       const line = 64 + window.innerHeight * 0.3
       let x = 0
       let active = -1
-      const levels = [0, ...NAV.map((n) => n.level)]
-      NAV.forEach((item, i) => {
-        const box = document.getElementById(item.id)?.getBoundingClientRect()
+      const levels = [0, ...SECTIONS.map((n) => n.level), level]
+      const ids = [...SECTIONS.map((n) => n.id), 'contact']
+      ids.forEach((id, i) => {
+        const box = document.getElementById(id)?.getBoundingClientRect()
         if (!box || box.top > line) return
         active = i
         x = links[i].offsetLeft + links[i].offsetWidth * Math.min(1, (line - box.top) / box.height)
       })
       const end = document.documentElement.scrollHeight - window.innerHeight
       if (window.scrollY >= end - 2) {
-        active = NAV.length - 1
+        active = ids.length - 1
         x = nav.current!.offsetWidth
       }
       links.forEach((a, i) => (i === active ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')))
@@ -48,7 +52,7 @@ export function Header() {
       window.removeEventListener('scroll', ask)
       window.removeEventListener('resize', ask)
     }
-  }, [])
+  }, [level])
 
   return (
     <header className="site-header">
@@ -57,8 +61,8 @@ export function Header() {
         <span className="brand-short">Quân</span>
       </a>
       <nav ref={nav} aria-label="Sections">
-        {NAV.map((item, i) => {
-          const before = NAV[i - 1]?.level ?? 0
+        {items.map((item, i) => {
+          const before = items[i - 1]?.level ?? 0
           return (
             <a
               key={item.id}

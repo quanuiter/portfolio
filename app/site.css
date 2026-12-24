@@ -222,7 +222,13 @@ main b { font-weight: 720; }
 .about dl > div { display: grid; grid-template-columns: 100px 1fr; gap: 16px; }
 .about dt { font-weight: 720; }
 
-.contact { background: var(--w); padding: clamp(64px, 12vh, 140px) 0 0; overflow: hidden; }
+.contact { background: var(--w); padding: clamp(64px, 12vh, 140px) 0 0; overflow: hidden; transition: background-color 1s, color 1s; }
+.contact[data-daypart='afternoon'] { background: var(--n2); }
+.contact[data-daypart='evening'] { background: var(--rem); color: #fff; }
+.contact[data-daypart='night'] { background: var(--n3); color: #fff; }
+.contact[data-daypart='night'] h2 { font-stretch: 125%; }
+.contact[data-daypart='evening'] .button.solid { background: #fff; border-color: #fff; color: var(--rem-deep); }
+.contact[data-daypart='night'] .button.solid { background: #fff; border-color: #fff; color: var(--n3); }
 .contact .lead { margin-top: 20px; }
 .contact .mail { margin: clamp(28px, 6vh, 64px) 0 clamp(20px, 3vh, 32px); }
 .contact .mail a { display: inline-block; font-size: clamp(24px, 5.6vw, 92px); line-height: 1.1; font-weight: 720; font-stretch: 70%; letter-spacing: -0.01em; transition: font-stretch 0.6s var(--slow); }
