@@ -12,7 +12,7 @@ export function About() {
         <h2 id="about-title">About</h2>
         <div>
           <p className="lead">
-            I study Information Systems at the University of Information Technology, VNU-HCM, with a GPA of 8.27 out of 10. I started with web apps and
+            I study Information Systems at the University of Information Technology, VNU-HCM, with a GPA of 8.44 out of 10. I started with web apps and
             databases, and ended up in research because I kept asking whether the model was really right.
           </p>
           <dl>

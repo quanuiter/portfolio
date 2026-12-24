@@ -195,9 +195,20 @@ main b { font-weight: 720; }
 .fall-key .fall-line { stroke: #ffd27a; stroke-width: 4; opacity: 1; }
 .fall figcaption { margin-top: 16px; max-width: 48em; font-size: 16px; line-height: 1.4; }
 
+/* Career: two steps up a hypnogram */
+.career { position: relative; height: calc(100svh - var(--bar-h)); min-height: 520px; max-height: 1000px; background: var(--page); overflow: hidden; }
+.career h2 { position: absolute; top: clamp(40px, 9vh, 96px); left: var(--gutter); }
+.career ol { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1.25fr; align-items: end; }
+.career li { padding: clamp(20px, 4.5vh, 48px) 8px 0 var(--gutter); overflow: hidden; background: var(--n2); }
+.career li + li { background: var(--w); }
+.career h3 { font-size: clamp(29px, 7.6vw, 140px); line-height: 0.95; font-weight: 790; font-stretch: 80%; letter-spacing: -0.02em; margin-left: -0.03em; white-space: nowrap; }
+.career li + li h3 { font-size: clamp(44px, 13vw, 240px); font-stretch: 100%; }
+.career li p { margin-top: 14px; font-size: clamp(18px, 2vw, 34px); line-height: 1.2; font-weight: 600; }
+.career canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
 /* More work, about, contact */
 .work { padding: clamp(64px, 12vh, 140px) 0; }
-.work h2, .about h2, .contact h2 { font-size: clamp(48px, 7.6vw, 130px); line-height: 0.92; font-weight: 790; font-stretch: 88%; letter-spacing: -0.02em; margin-left: -0.03em; }
+.work h2, .career h2, .about h2, .contact h2 { font-size: clamp(48px, 7.6vw, 130px); line-height: 0.92; font-weight: 790; font-stretch: 88%; letter-spacing: -0.02em; margin-left: -0.03em; }
 .work ul { margin-top: clamp(32px, 6vh, 64px); }
 .work li { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) 110px; gap: 8px clamp(24px, 4vw, 64px); padding: clamp(18px, 3vh, 30px) 0; border-top: 1px solid var(--rule); }
 .work h3 { font-size: clamp(30px, 3.7vw, 62px); line-height: 1; font-weight: 720; font-stretch: 70%; white-space: nowrap; transition: font-stretch 0.6s var(--slow); }
@@ -231,7 +242,10 @@ main b { font-weight: 720; }
   .brand-short { display: block; }
   .site-header { gap: 14px; }
   .site-header nav { flex: 1; max-width: 330px; }
-  .site-header nav a { flex: 1 1 auto; min-width: 0; padding-left: 4px; padding-right: 6px; font-size: 12px; }
+  .site-header nav a { flex: 1 1 auto; min-width: 0; padding-left: 3px; padding-right: 4px; font-size: 11.5px; }
+  .nav-long { display: none; }
+  .nav-work { display: inline-block; }
+  .nav-work::first-letter { text-transform: uppercase; }
   .site-header nav a:hover, .site-header nav a[aria-current] { font-stretch: 100%; }
   .hero h1 { display: block; height: auto; line-height: 0.98; }
   .hero-word + .hero-word { margin-left: 0; }

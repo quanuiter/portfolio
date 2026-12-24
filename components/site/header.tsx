@@ -6,7 +6,8 @@ import { useEffect, useRef } from 'react'
 const NAV = [
   { id: 'sleeptcn', label: 'SleepTCN', level: 4, color: '#1E3C84' },
   { id: 'nli', label: 'NLI', level: 1, color: '#B83A76' },
-  { id: 'work', label: 'More work', level: 3, color: '#4A90D9' },
+  { id: 'career', label: 'Career', level: 3, color: '#4A90D9' },
+  { id: 'work', label: 'More work', level: 4, color: '#1E3C84' },
   { id: 'about', label: 'About', level: 2, color: '#A3CDEB' },
   { id: 'contact', label: 'Contact', level: 0, color: '#F2B13B' },
 ]
@@ -64,7 +65,14 @@ export function Header() {
               href={`#${item.id}`}
               style={{ '--level': item.level, '--rise': Math.min(before, item.level), '--drop': Math.abs(before - item.level), '--bar': item.color } as React.CSSProperties}
             >
-              {item.label}
+              {item.id === 'work' ? (
+                <>
+                  <span className="nav-long">More </span>
+                  <span className="nav-work">work</span>
+                </>
+              ) : (
+                item.label
+              )}
             </a>
           )
         })}

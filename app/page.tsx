@@ -1,4 +1,5 @@
 import { About } from '@/components/site/about'
+import { Career } from '@/components/site/career'
 import { Contact } from '@/components/site/contact'
 import { Header } from '@/components/site/header'
 import { Hero } from '@/components/site/hero'
@@ -20,6 +21,7 @@ export default function Home() {
           <SleepFindings />
         </div>
         <Nli />
+        <Career />
         <Work />
         <About />
         <Contact />

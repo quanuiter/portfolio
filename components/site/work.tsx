@@ -18,30 +18,6 @@ const PROJECTS = [
     code: 'https://github.com/quanuiter/GiaPhaA',
     demo: 'https://gia-pha-a.vercel.app',
   },
-  {
-    name: 'Document chatbot',
-    text: 'Answers questions from company PDFs and shows the passage it used. If the answer isn’t in the documents, it says so.',
-    tech: 'LangChain, local embeddings, Gemini, Streamlit',
-    code: 'https://github.com/quanuiter/RAG_Chatbot',
-  },
-  {
-    name: '666words',
-    text: 'Write something anonymously, in 666 words or fewer. No account, no personal data, one link to share.',
-    tech: 'Next.js, TypeScript, Supabase',
-    code: 'https://github.com/quanuiter/666words',
-  },
-  {
-    name: 'FishShop',
-    text: 'An online shop for anglers, with checkout, an admin side for stock and orders, and a shared log for showing off your catch.',
-    tech: 'Laravel, PHP, MySQL, Tailwind CSS',
-    code: 'https://github.com/quanuiter/fishshop',
-  },
-  {
-    name: 'TalentHub',
-    text: 'Recruiters post jobs, candidates apply with a CV, and both sides can follow what happens next.',
-    tech: 'React, Express, MongoDB',
-    code: 'https://github.com/quanuiter/TalentHub',
-  },
 ]
 
 export function Work() {

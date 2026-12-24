@@ -3,6 +3,12 @@ const NLI = 'https://github.com/quanuiter/NLI'
 
 const ROWS = [
   {
+    name: 'Career',
+    text: 'AI engineer intern at AI POWER, then AI intern at Bosch.',
+    tech: '',
+    links: [['See the career', '#career']],
+  },
+  {
     name: 'SleepTCN',
     text: 'Reads one EEG channel and scores a whole night of sleep. On 500 people it had never seen, it beat the baseline I reproduced by 0.047 macro-F1, with a tenth of the training time. I’m first author of the manuscript.',
     tech: 'PyTorch, ResNet-1D, TCN, signal processing',
@@ -25,10 +31,10 @@ const ROWS = [
     ],
   },
   {
-    name: 'And seven more',
-    text: 'A data warehouse, a petrol price forecast, a document chatbot, and four full-stack web apps.',
-    tech: 'SQL Server, Power BI, React, Next.js, Node.js, Laravel',
-    links: [['See all seven', '#work']],
+    name: 'And three more',
+    text: 'A data warehouse, a petrol price forecast and a family tree web app.',
+    tech: 'SQL Server, Power BI, Python, React, Node.js',
+    links: [['See all three', '#work']],
   },
 ]
 
@@ -46,7 +52,7 @@ export function Overview() {
               <h3>{row.name}</h3>
               <div>
                 <p>{row.text}</p>
-                <p className="overview-tech">{row.tech}</p>
+                {row.tech && <p className="overview-tech">{row.tech}</p>}
               </div>
               <p className="overview-links">
                 {row.links.map(([label, href]) => (

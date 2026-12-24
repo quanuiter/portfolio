@@ -204,16 +204,16 @@ export function Hero() {
     <section ref={section} id="top" className="hero">
       <dl className="hero-facts">
         <div>
+          <dt>Experience</dt>
+          <dd>AI intern at Bosch and AI POWER</dd>
+        </div>
+        <div>
           <dt>Studying</dt>
-          <dd>Information Systems at UIT, VNU-HCM</dd>
+          <dd>Information Systems at UIT, GPA 8.44</dd>
         </div>
         <div>
           <dt>Working on</dt>
           <dd>Machine learning research, data, full-stack web</dd>
-        </div>
-        <div>
-          <dt>GPA</dt>
-          <dd>8.27 out of 10</dd>
         </div>
         <div>
           <dt>Based in</dt>
