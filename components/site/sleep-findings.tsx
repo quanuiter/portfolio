@@ -60,7 +60,10 @@ export function SleepFindings() {
             convolutions. Signals from <a href="https://physionet.org/content/sleep-edfx/1.0.0/">Sleep-EDF Expanded</a> on PhysioNet.
           </p>
           <p className="links">
-            <a className="button solid" href={`${REPO}/blob/main/Reports/output/pdf/SleepTCN_Scientific_Article_EN.pdf`}>
+            <a className="button solid" href="https://sleeptcn.streamlit.app/">
+              Try the live demo
+            </a>
+            <a className="button" href={`${REPO}/blob/main/Reports/output/pdf/SleepTCN_Scientific_Article_EN.pdf`}>
               Read the manuscript
             </a>
             <a className="button" href={REPO}>

@@ -13,6 +13,7 @@ const ROWS = [
     text: 'Reads one EEG channel and scores a whole night of sleep. On 500 people it had never seen, it beat the baseline I reproduced by 0.047 macro-F1, with a tenth of the training time. I’m first author of the manuscript.',
     tech: 'PyTorch, ResNet-1D, TCN, signal processing',
     links: [
+      ['Live demo', 'https://sleeptcn.streamlit.app/'],
       ['Walk through the night', '#sleeptcn'],
       ['Results', '#sleep-results'],
       ['Manuscript', `${SLEEP}/blob/main/Reports/output/pdf/SleepTCN_Scientific_Article_EN.pdf`],
