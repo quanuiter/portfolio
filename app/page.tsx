@@ -1,21 +1,27 @@
-import { PortfolioHeader } from '@/components/portfolio-header'
-import { HeroSection } from '@/components/hero-section'
-import { AboutSection } from '@/components/about-section'
-import { SkillsSection } from '@/components/skills-section'
-import { ProjectsSection } from '@/components/projects-section'
-import { ContactSection } from '@/components/contact-section'
-import { Footer } from '@/components/footer'
+import { About } from '@/components/site/about'
+import { Contact } from '@/components/site/contact'
+import { Header } from '@/components/site/header'
+import { Hero } from '@/components/site/hero'
+import { NightDescent } from '@/components/site/night-descent'
+import { Nli } from '@/components/site/nli'
+import { SleepFindings } from '@/components/site/sleep-findings'
+import { Work } from '@/components/site/work'
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background">
-      <PortfolioHeader />
-      <HeroSection />
-      <AboutSection />
-      <SkillsSection />
-      <ProjectsSection />
-      <ContactSection />
-      <Footer />
-    </main>
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <div id="sleeptcn">
+          <NightDescent />
+          <SleepFindings />
+        </div>
+        <Nli />
+        <Work />
+        <About />
+        <Contact />
+      </main>
+    </>
   )
 }

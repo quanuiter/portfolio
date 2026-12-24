@@ -4,25 +4,25 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #faf7f2;
-  --foreground: #3d3530;
-  --card: #fffbf7;
-  --card-foreground: #3d3530;
-  --popover: #fffbf7;
-  --popover-foreground: #3d3530;
-  --primary: #8b6f47;
-  --primary-foreground: #faf7f2;
-  --secondary: #e8dfd5;
-  --secondary-foreground: #3d3530;
-  --muted: #a89982;
-  --muted-foreground: #7b6f63;
-  --accent: #d4a574;
-  --accent-foreground: #3d3530;
+  --background: #f5f7fc;
+  --foreground: #121a3a;
+  --card: #ffffff;
+  --card-foreground: #121a3a;
+  --popover: #ffffff;
+  --popover-foreground: #121a3a;
+  --primary: #1e3c84;
+  --primary-foreground: #f5f7fc;
+  --secondary: #d3dbec;
+  --secondary-foreground: #121a3a;
+  --muted: #e3e9f5;
+  --muted-foreground: #55608a;
+  --accent: #f2b13b;
+  --accent-foreground: #121a3a;
   --destructive: #c9594c;
   --destructive-foreground: #fafafa;
-  --border: #e8dfd5;
-  --input: #fffbf7;
-  --ring: #8b6f47;
+  --border: #d3dbec;
+  --input: #ffffff;
+  --ring: #1e3c84;
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -40,25 +40,25 @@
 }
 
 .dark {
-  --background: #faf7f2;
-  --foreground: #3d3530;
-  --card: #fffbf7;
-  --card-foreground: #3d3530;
-  --popover: #fffbf7;
-  --popover-foreground: #3d3530;
-  --primary: #8b6f47;
-  --primary-foreground: #faf7f2;
-  --secondary: #e8ddf5;
-  --secondary-foreground: #3d3530;
-  --muted: #a89982;
-  --muted-foreground: #7b6f63;
-  --accent: #d4a574;
-  --accent-foreground: #3d3530;
+  --background: #f5f7fc;
+  --foreground: #121a3a;
+  --card: #ffffff;
+  --card-foreground: #121a3a;
+  --popover: #ffffff;
+  --popover-foreground: #121a3a;
+  --primary: #1e3c84;
+  --primary-foreground: #f5f7fc;
+  --secondary: #d3dbec;
+  --secondary-foreground: #121a3a;
+  --muted: #e3e9f5;
+  --muted-foreground: #55608a;
+  --accent: #f2b13b;
+  --accent-foreground: #121a3a;
   --destructive: #c9594c;
   --destructive-foreground: #fafafa;
-  --border: #e8dfd5;
-  --input: #fffbf7;
-  --ring: #8b6f47;
+  --border: #d3dbec;
+  --input: #ffffff;
+  --ring: #1e3c84;
   --chart-1: oklch(0.488 0.243 264.376);
   --chart-2: oklch(0.696 0.17 162.48);
   --chart-3: oklch(0.769 0.188 70.08);
@@ -75,8 +75,7 @@
 }
 
 @theme inline {
-  --font-sans: 'Geist', 'Geist Fallback';
-  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --font-sans: var(--font-archivo), sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -122,168 +121,4 @@
   body {
     @apply bg-background text-foreground;
   }
-}
-
-@keyframes gradient-shift {
-  0%, 100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-@keyframes fade-in-up {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes glow {
-  0%, 100% {
-    box-shadow: 0 0 20px rgba(139, 111, 71, 0.2);
-  }
-  50% {
-    box-shadow: 0 0 30px rgba(212, 165, 116, 0.3);
-  }
-}
-
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-@keyframes slideInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-40px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes slideInRight {
-  from {
-    opacity: 0;
-    transform: translateX(40px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-@keyframes fadeInScale {
-  from {
-    opacity: 0;
-    transform: scale(0.95);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-.animate-gradient-shift {
-  animation: gradient-shift 3s ease infinite;
-  background-size: 200% 200%;
-}
-
-.animate-fade-in-up {
-  animation: fade-in-up 0.6s ease-out;
-}
-
-.animate-glow {
-  animation: glow 2s ease-in-out infinite;
-}
-
-.animate-float {
-  animation: float 3s ease-in-out infinite;
-}
-
-.animate-slide-in-left {
-  animation: slideInLeft 0.6s ease-out;
-}
-
-.animate-slide-in-right {
-  animation: slideInRight 0.6s ease-out;
-}
-
-.animate-fade-scale {
-  animation: fadeInScale 0.6s ease-out;
-}
-
-/* Subtle dot pattern background */
-.pattern-dots {
-  background-image: radial-gradient(circle, rgba(139, 111, 71, 0.1) 1px, transparent 1px);
-  background-size: 30px 30px;
-}
-
-/* Subtle line pattern */
-.pattern-lines {
-  background-image: repeating-linear-gradient(
-    90deg,
-    transparent,
-    transparent 49px,
-    rgba(212, 165, 116, 0.05) 49px,
-    rgba(212, 165, 116, 0.05) 50px
-  );
-}
-
-/* Diagonal pattern */
-.pattern-diagonal {
-  background-image: repeating-linear-gradient(
-    45deg,
-    rgba(139, 111, 71, 0.03),
-    rgba(139, 111, 71, 0.03) 20px,
-    transparent 20px,
-    transparent 40px
-  );
-}
-
-.gradient-text {
-  background: linear-gradient(135deg, #8b6f47 0%, #d4a574 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.glass-effect {
-  background: rgba(251, 247, 242, 0.6);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(139, 111, 71, 0.15);
-}
-
-.artistic-line {
-  position: relative;
-  display: inline-block;
-  text-decoration: none;
-  border-bottom: 2px solid #8b6f47;
-  padding-bottom: 2px;
-}
-
-.artistic-line::after {
-  content: '';
-  position: absolute;
-  width: 0;
-  height: 2px;
-  bottom: -2px;
-  left: 0;
-  background-color: #d4a574;
-  transition: width 0.3s ease;
-}
-
-.artistic-line:hover::after {
-  width: 100%;
 }

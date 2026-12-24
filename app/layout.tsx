@@ -1,30 +1,17 @@
 import type { Metadata } from 'next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import { Archivo } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
+import './site.css'
 
-const _geist = Geist({ subsets: ["latin"] });
-const _geistMono = Geist_Mono({ subsets: ["latin"] });
+const archivo = Archivo({ subsets: ['latin', 'latin-ext', 'vietnamese'], axes: ['wdth'], variable: '--font-archivo' })
 
 export const metadata: Metadata = {
-  title: 'Ngô Nhật Quân | Systems Information Student',
-  description: 'Portfolio của Ngô Nhật Quân - Sinh viên năm 3 ngành Hệ thống Thông tin',
+  title: 'Ngô Nhật Quân',
+  description: 'Information Systems student at UIT, VNU-HCM. I build models that read brainwaves and Vietnamese, then go looking for where they break.',
   generator: 'By Him Self',
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
+    icon: '/icon.svg',
     apple: '/apple-icon.png',
   },
 }
@@ -35,8 +22,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-background">
-      <body className="font-sans antialiased">
+    <html lang="en" className={archivo.variable}>
+      <body>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
